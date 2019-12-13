@@ -10,9 +10,9 @@ However, `DeviceHandler` expected to be the base class for all controlled device
 and usually inherit class uses default constructor.
 Therefore, it is convenient to know `DeviceHandler`'s constructor.
 
-### `DeviceHandler.__init__(DeviceHandler, visa.resource.Resource)`
-`DeviceHandler` requires to access to `visa.resource.Resource` instance for sending commands.
-This instance must be given on instance creation.
+### `DeviceHandler.__init__(self, resource)`
+* `self`: Access for itself.
+* `resource`: `visa.resource.Resource` instance. This is required for sending commands to device.
 
 ## Subclasses
 ### `LockinAmplifier`
